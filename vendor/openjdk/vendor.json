@@ -1,0 +1,10 @@
+{
+  "license_directory": "licenses",
+  "folder": "openjdk",
+  "repo": "https://github.com/openjdk/jdk21u",
+  "version": "21.0.13.1+2",
+  "source": "https://github.com/openjdk/jdk21u/tree/jdk-21.0.13.1+2",
+  "license": "GPL-2.0-only WITH Classpath-exception-2.0",
+  "integration": "JAVA.BIN and JAVAC.BIN in /SDOS/TERM/TOOLS and /SDOS/PROGRAMS/OPENJDK, x86_64, ring 3, on vendor/musl, selected with src_expansions/openjdk. The source is not in this folder: build/sdos/source.sh downloads the version above, a newer release of Java 21 or OPENJDK_SOURCE_VERSION, and build/sdos/build.sh changes two lines (imageFile.cpp: memory_map_image = false; metaspaceSettings.hpp: chunks of at most 16 MiB). libffi comes from the Debian package libffi-dev.",
+  "commit": "7a7090bd432d6e8b4e6106593957513a84e7add4"
+}
